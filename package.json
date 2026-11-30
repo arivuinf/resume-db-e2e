@@ -1,0 +1,14 @@
+{
+  "name": "resume-db-e2e",
+  "private": true,
+  "scripts": {
+    "auth": "playwright codegen --save-storage=.auth/user.json https://minotaurstgats-b9hrcxayg0c0hdcv.eastus-01.azurewebsites.net/",
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^22.0.0"
+  }
+}
